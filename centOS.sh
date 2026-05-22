@@ -21,5 +21,8 @@ cd juice-shop
 npm install
 npm start
 
+# Remover doker 
+docker rm -f $(docker ps -aq)
+
 # Inciar docker
-docker run -d -p 3000:3000 docker.io/bkimminich/juice-shop
+docker run -d --network host docker.io/bkimminich/juice-shop
